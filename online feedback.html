@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Feedback System</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+        
+        h2 {
+            text-align: center;
+	    text-decoration:underline;
+	    font-family:century;
+	    color:purple;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 2px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            background:purple;
+            color: white;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background:"purple;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Online Feedback System</h2>
+    <p>Please share your valuable feedback with us!</p>
+
+    <form action="C:\xampp\htdocs\php\insert.php"method="post">
+        <label>Name:</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+	
+	<lable><b>Roll no:</b></lable>
+	<input type="text" name="Roll no" placeholder="Enter your roll number" required>
+
+	<lable><b>Branch:</b></lable>
+	<select name="Branch" required>
+	<option>select your branch</option>
+	<option>CSE</option>
+	<option>ECE</option>
+	<option>EEE</option>
+	<option>AIDS</option>
+	<option>AIML</option>
+	</select>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label >Rate Us:</label>
+        <select name="rating" required>
+            <option>Select rating</option>
+            <option value="5">★★★★★ - Excellent</option>
+            <option value="4">★★★★☆ - Good</option>
+            <option value="3">★★★☆☆ - Average</option>
+            <option value="2">★★☆☆☆ - Poor</option>
+            <option value="1">★☆☆☆☆ - Very Poor</option>
+        </select>
+
+        <label>Feedback Message:</label>
+        <textarea name="message" rows="5" placeholder="Write your feedback here..." required></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+</div>
+
+</body>
+</html>
